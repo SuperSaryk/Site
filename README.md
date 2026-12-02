@@ -19,4 +19,3 @@ A modern, responsive web application built using the ASP.NET Core framework. Thi
 
 ### Prerequisites
 * [.NET SDK](https://dotnet.microsoft.com/download) installed on your machine.
-* An IDE like Visual Studio, Visual Studio Code, or Rider.
